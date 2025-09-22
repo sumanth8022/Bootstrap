@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SimpleSite with Images</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      padding-top: 60px;
+      font-family: sans-serif;
+      background-color: #f2f2f2;
+    }
+    .navbar {
+      background-color: #004080;
+    }
+    .navbar-brand, .nav-link {
+      color: #ffffff !important;
+    }
+    .hero {
+      background-color: #e6f0ff;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    .section-title {
+      font-size: 1.8rem;
+      color: #004080;
+      margin-bottom: 1.5rem;
+    }
+    .service-box {
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .service-box img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border-radius: 4px;
+    }
+    footer {
+      background-color: #004080;
+      color: white;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #cce0ff;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">SimpleSite</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon bg-light"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-5">Welcome to SimpleSite</h1>
+      <p class="lead">Clean. Simple. Responsive.</p>
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80" alt="Hero Image">
+    </div>
+  </section>
+
+  <section id="about" class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title">About Us</h2>
+      <p>We build fast and lightweight websites using Bootstrap and modern web tools. Our focus is simplicity, speed, and mobile-first design.</p>
+      <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1000&q=80" class="img-fluid mt-4 rounded" alt="About Image">
+    </div>
+  </section>
+
+  <section id="services" class="py-5 bg-white">
+    <div class="container text-center">
+      <h2 class="section-title">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="service-box">
+            <img src="https://images.unsplash.com/photo-1502882709730-69b1f50d3c6b?auto=format&fit=crop&w=800&q=80" alt="Web Design">
+            <h5>Web Design</h5>
+            <p>Modern, responsive layouts built for every screen size.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+            <img src="https://images.unsplash.com/photo-1581093588401-61c35ff6b1c6?auto=format&fit=crop&w=800&q=80" alt="Development">
+            <h5>Development</h5>
+            <p>Clean and efficient front-end development using HTML, CSS, JS.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Support">
+            <h5>Support</h5>
+            <p>Ongoing support, maintenance, and optimization services.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4"></textarea>
+            </div>
+            <div class="text-end">
+              <button type="submit" class="btn btn-primary">Send</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center">
+    <div class="container">
+      <p>© <span id="year"></span> SimpleSite</p>
+      <a href="#">Privacy</a> | <a href="#">Terms</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
